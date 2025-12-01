@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HotelBookingApp</string>
+    
+    <string name="hotel_valentines">Valentines Retreat</string>
+    <string name="hotel_byke">The Byke Resort</string>
+    <string name="hotel_mayflower">Mayflower Beach Resort</string>
+    <string name="hotel_aurelia">Aurelia Resort</string>
+    <string name="hotel_ginger">Ginger Resort</string>
+</resources>
